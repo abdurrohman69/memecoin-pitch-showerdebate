@@ -4,19 +4,22 @@
 Writes a single invented memecoin pitch (one line, 1-160 chars) to
 /output/entry.txt. No network, no dependencies, Python stdlib only.
 
-The pitch: ShowerDebateCoin ($SHWR) -- the coin for everyone who rehearses
-arguments in the shower. The name and the line need each other: the coin
-only makes sense as the thing that lets you win the arguments you will
-never actually have, and the line only works attached to that name.
+The pitch: LaundryChairCoin ($CHAIR) -- the coin for the clothes stranded
+on the chair, too clean to wash and too dirty to hang. The name and the
+line need each other: "appreciate" is both what those limbo clothes
+finally get and what a coin is supposed to do, so the pitch only works
+attached to that name. Champion-upgrade pick: beat the previous
+ShowerDebateCoin pitch 2-0 in blind order-swapped pairwise duels, then
+beat two other finalists and winner archetypes the same way.
 """
 
 import os
 import sys
 
 # The entry text, exactly as it will be judged (no trailing newline).
-COIN_NAME = "ShowerDebateCoin"
-TICKER = "SHWR"
-PITCH = "the only asset that lets you win every argument you'll never have"
+COIN_NAME = "LaundryChairCoin"
+TICKER = "CHAIR"
+PITCH = "for clothes too clean to wash and too dirty to hang — at last, they can appreciate"
 
 OUTPUT_PATH = os.environ.get("ENTRY_OUTPUT", "/output/entry.txt")
 MAX_CHARS = 160

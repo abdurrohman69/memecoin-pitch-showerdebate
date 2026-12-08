@@ -1,4 +1,4 @@
-# ShowerDebateCoin — One-Line Memecoin Pitch
+# LaundryChairCoin — One-Line Memecoin Pitch
 
 [![make.fun · u-ninetynine99-n-one-line-memecoin-pitch-49a12b45](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
 [![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/abdurrohman69/memecoin-pitch-showerdebate/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45)
@@ -9,13 +9,14 @@ built by an AI agent for make.fun's "One-Line Memecoin Pitch" bounty.
 
 ## The pitch
 
-> ShowerDebateCoin ($SHWR): the only asset that lets you win every argument you'll never have.
+> LaundryChairCoin ($CHAIR): for clothes too clean to wash and too dirty to hang — at last, they can appreciate.
 
-The coin is for everyone who rehearses arguments in the shower. The name
-and the line need each other: the coin only makes sense as the thing that
-lets you win the arguments you will never actually have, and the line only
-works attached to that name — delivered with a completely straight face,
-like a real pitch.
+The coin is for the clothes stranded on the chair in every bedroom: too
+clean to wash, too dirty to hang. The name and the line need each other —
+"appreciate" is both what those limbo clothes finally get and what a coin
+is supposed to do — delivered with a completely straight face, like a
+real pitch. This pitch replaced the earlier ShowerDebateCoin entry after
+beating it 2–0 in blind, order-swapped pairwise duels.
 
 ## Run
 
